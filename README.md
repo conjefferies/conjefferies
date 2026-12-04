@@ -1,8 +1,3 @@
-### MSc Environmental Data Science student at the University of Leeds.
-Specialising in geospatial analysis, remote sensing, and the application of machine learning to environmental systems.
-
-zndv0003@leeds.ac.uk
-
 # Hi, I'm a Computer Science and Environmental Data Science Graduate
 
 I'm interested in applying machine learning, artificial intelligence and remote sensing to environmental and climate research, particularly within the cryosphere.
@@ -36,6 +31,10 @@ The project involved satellite image preprocessing, geospatial analysis, deep-le
 - MSc Environmental Data Science and Analytics — University of Leeds
 - BSc (Hons) Computer Science (Artificial Intelligence) — University of Plymouth
 - Level 3 BTEC Information Technology - PETROC
+
+### How to reach me
+You can send me an email at connorjefferies19@gmail.com
+
 <!--
 **conjefferies/conjefferies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
