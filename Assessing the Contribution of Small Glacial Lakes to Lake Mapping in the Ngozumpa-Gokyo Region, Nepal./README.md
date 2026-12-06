@@ -1,5 +1,17 @@
 # Assessing the Contribution of Small Glacial Lakes to Lake Mapping in the Ngozumpa-Gokyo Region, Nepal
 
+## Project Preview
+
+This project investigates the contribution of small glacial lakes to lake mapping in the Ngozumpa-Gokyo region of Nepal, using Sentinel-2 satellite imagery, NDWI thresholding and a U-Net convolutional neural network.
+
+![Study Area Map](https://drive.google.com/thumbnail?id=1wVf3yOawbXeYvDwzTQJEQtZpfjfRIAJd&sz=w1000)
+![View of Lakes](https://drive.google.com/thumbnail?id=1u00DfofXqbEpqkXxjkodX35Bfj6aCqVc&sz=w1000)
+
+![NDWI vs DOI](https://drive.google.com/thumbnail?id=1jkkTnf9BwMVzJ-OKA1d3b9qu1QmCGFH7&sz=w1000)
+![CNN vs DOI](https://drive.google.com/thumbnail?id=10uyKZNPdhlGPWDh37jQQQO73RQ7JSfRJ&sz=w1000)
+
+![Lake detection performance by lake size](https://drive.google.com/thumbnail?id=1KB38Lgld43qNQ_IbxgOTO86ijOIxqPRU&sz=w1000)
+
 ### Code_Notebook_v1.ipynb
 The Jupyter Notebook contains the main analysis. It covers:
 
