@@ -4,12 +4,17 @@
 
 This project investigates the contribution of small glacial lakes to lake mapping in the Ngozumpa-Gokyo region of Nepal, using Sentinel-2 satellite imagery, NDWI thresholding and a U-Net convolutional neural network.
 
+The analysis examines how lake size influences detection performance and the representation of lake abundance and spatial distribution.
+
+#### Study Area
 ![Study Area Map](https://drive.google.com/thumbnail?id=1wVf3yOawbXeYvDwzTQJEQtZpfjfRIAJd&sz=w1000)
 ![View of Lakes](https://drive.google.com/thumbnail?id=1u00DfofXqbEpqkXxjkodX35Bfj6aCqVc&sz=w1000)
 
+#### CNN and NDWI compared to DOI
 ![NDWI vs DOI](https://drive.google.com/thumbnail?id=1jkkTnf9BwMVzJ-OKA1d3b9qu1QmCGFH7&sz=w1000)
 ![CNN vs DOI](https://drive.google.com/thumbnail?id=10uyKZNPdhlGPWDh37jQQQO73RQ7JSfRJ&sz=w1000)
 
+#### Lake Detection by Size
 ![Lake detection performance by lake size](https://drive.google.com/thumbnail?id=1KB38Lgld43qNQ_IbxgOTO86ijOIxqPRU&sz=w1000)
 
 ### Code_Notebook_v1.ipynb
